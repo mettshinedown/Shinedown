@@ -4,10 +4,10 @@ export const Status=({children}:{children:React.ReactNode})=><span className="in
 export const Empty=({text}:{text:string})=><p className="border border-dashed border-line p-6 text-mute">{text}</p>;
 const links=[["Home","/"],["Super Fan Visit","/experiences/beth-hedges"],["Events","/events"],["About","/#about"],["FAQ","/#faq"],["Contact","/#contact"],["Login","/login"],["Create Account","/register"]];
 export function Nav(){const items=links.map(([t,h])=><Link key={h} href={h} className="py-2 text-mute hover:text-white">{t}</Link>);
-return <header className="border-b border-line"><p className="bg-blood px-4 py-1 text-center text-sm">An official; real tickets, bookings or payments.</p>
+return <header className="border-b border-line"><p className="bg-blood px-4 py-1 text-center text-sm"></p>
 <div className="wrap flex flex-wrap items-center justify-between gap-2 py-3"><Link href="/" className="font-display text-xl">Shinedown VIP Experience <span className="text-ember"></span></Link>
 <nav className="hidden gap-5 text-sm lg:flex">{items}</nav><details className="lg:hidden"><summary className="cursor-pointer py-2">Menu</summary><nav className="flex flex-col">{items}</nav></details></div></header>}
 export function Footer(){return <footer id="contact" className="mt-20 border-t border-line py-10 text-sm text-mute"><div className="wrap space-y-3">
 <nav className="flex flex-wrap gap-4">{[...links,["Privacy policy","/privacy"],["Terms of service","/terms"]].map(([t,h])=><Link key={h} href={h}>{t}</Link>)}</nav>
 <p>Contact : hello@shinedown.com</p><p>Shinedown VIP Experience is a platform and is officially affiliated with Shinedown, its members, management .</p></div></footer>}
-export const EventCard=({e}:{e:Event})=><article className="card"><Status>{e.status}</Status><h3 className="mt-3">{e.name}</h3><p className="text-mute">{e.artist}<br/>{when(e.date)} (sample date)<br/>{e.venue}, {e.city}, {e.country}</p><p className="my-3">{e.description}</p><Link className="ghost" href={`/events/${e.id}`}>View event details</Link></article>;
+export const EventCard=({e}:{e:Event})=><article className="card"><Status>{e.status}</Status><h3 className="mt-3">{e.name}</h3><p className="text-mute">{e.artist}<br/>{when(e.date)}<br/>{e.venue}, {e.city}, {e.country}</p><p className="my-3">{e.description}</p><Link className="ghost" href={`/events/${e.id}`}>View event details</Link></article>;
