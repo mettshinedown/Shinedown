@@ -4,7 +4,7 @@ export const Status=({children}:{children:React.ReactNode})=><span className="in
 export const Empty=({text}:{text:string})=><p className="border border-dashed border-line p-6 text-mute">{text}</p>;
 const links=[["Home","/"],["Super Fan Visit","/experiences/nova-reyes"],["Events","/events"],["About","/#about"],["FAQ","/#faq"],["Contact","/#contact"],["Login","/login"],["Create Account","/register"]];
 export function Nav(){const items=links.map(([t,h])=><Link key={h} href={h} className="py-2 text-mute hover:text-white">{t}</Link>);
-return <header className="border-b border-line">
+return <header className="border-b border-line"><p className="bg-blood px-4 py-1 text-center text-sm">Fan-made demonstration. Not official; no real tickets, bookings or payments.</p>
 <div className="wrap flex flex-wrap items-center justify-between gap-2 py-3"><Link href="/" className="font-display text-xl">Shinedown VIP Experience <span className="text-ember">demo</span></Link>
 <nav className="hidden gap-5 text-sm lg:flex">{items}</nav><details className="lg:hidden"><summary className="cursor-pointer py-2">Menu</summary><nav className="flex flex-col">{items}</nav></details></div></header>}
 export function Footer(){return <footer id="contact" className="mt-20 border-t border-line py-10 text-sm text-mute"><div className="wrap space-y-3">
