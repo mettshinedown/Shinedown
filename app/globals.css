@@ -9,5 +9,5 @@ h1{@apply text-4xl font-bold sm:text-5xl}h2{@apply text-3xl}h3{@apply text-xl}
 .btn{@apply inline-block bg-blood px-5 py-3 font-semibold hover:bg-red-800 disabled:opacity-50}
 .ghost{@apply inline-block border border-line px-5 py-3 font-semibold hover:border-white}
 .card{@apply border border-line bg-coal p-5}
-.stage{background:radial-gradient(ellipse 25% 90% at 20% 0,#b3121f88,transparent),radial-gradient(ellipse 18% 80% at 60% 0,#ffffff22,transparent),radial-gradient(ellipse 30% 100% at 90% 0,#b3121f66,transparent),#08080a}
+.stage{background:linear-gradient(#08080a88,#08080acc),url(/stage.svg) center/cover,#08080a}
 }
