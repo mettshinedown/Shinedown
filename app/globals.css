@@ -1,0 +1,13 @@
+@import url("https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Inter:wght@400;600&display=swap");
+@tailwind base;@tailwind components;@tailwind utilities;
+body{@apply bg-ink text-white;font-family:Inter,system-ui,sans-serif}
+h1,h2,h3{@apply font-display tracking-tight}
+h1{@apply text-4xl font-bold sm:text-5xl}h2{@apply text-3xl}h3{@apply text-xl}
+:focus-visible{@apply outline outline-2 outline-offset-2 outline-ember}
+@layer components{
+.wrap{@apply mx-auto max-w-6xl px-5}
+.btn{@apply inline-block bg-blood px-5 py-3 font-semibold hover:bg-red-800 disabled:opacity-50}
+.ghost{@apply inline-block border border-line px-5 py-3 font-semibold hover:border-white}
+.card{@apply border border-line bg-coal p-5}
+.stage{background:radial-gradient(ellipse 25% 90% at 20% 0,#b3121f88,transparent),radial-gradient(ellipse 18% 80% at 60% 0,#ffffff22,transparent),radial-gradient(ellipse 30% 100% at 90% 0,#b3121f66,transparent),#08080a}
+}

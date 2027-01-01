@@ -1,0 +1,1 @@
+export default function Page(){return <main className="wrap max-w-2xl space-y-4 py-12"><h1>Privacy policy</h1><p>This version does not send or store anything you type. It loads fonts from Google Fonts, which receives ordinary request data such as your IP address.</p><p>This is placeholder text for a demonstration, not legal advice.</p></main>}

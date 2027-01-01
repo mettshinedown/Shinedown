@@ -1,0 +1,1 @@
+export default function Page(){return <main className="wrap max-w-2xl space-y-4 py-12"><h1>Terms of service</h1><p>This fan-made demonstration sells nothing and grants no admission or artist access. All events, bookings and payments are fictional.</p><p>This is placeholder text for a demonstration, not legal advice.</p></main>}
